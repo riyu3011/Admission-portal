@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Admission Portal</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #a18cd1, #fbc2eb);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:rgba(0,0,0,0.6);
+    color:white;
+    position:sticky;
+    top:0;
+}
+
+.navbar a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    color:yellow;
+}
+
+.header{
+    text-align:center;
+    color:black;
+    padding:40px 20px;
+    font-family:Lucida Handwriting;
+
+}
+
+.header h1{
+    margin:0;
+    font-size:35px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    padding:25px;
+    width:350px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+    color:white;
+}
+
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:10px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+.btns{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.submit{
+    background:#28a745;
+    color:white;
+}
+
+.reset{
+    background:#dc3545;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.7);
+    color:white;
+    margin-top:20px;
+}
+
+@media(max-width:600px){
+    .card{
+        width:90%;
+    }
+
+    .navbar{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <div><b>🎓 Polytechnic College</b></div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Admission</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<div class="header">
+    <h1>Admission Portal</h1>
+    <p>Apply Online for Polytechnic Courses</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2 style="text-align:center;">Admission Form</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+<input type="text" placeholder="Father's Name" required>
+<input type="number" placeholder="Mobile Number" required>
+<input type="email" placeholder="Email" required>
+
+<textarea placeholder="Address"></textarea>
+
+<select>
+    <option>Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+</select>
+
+<select>
+    <option>Category</option>
+    <option>General</option>
+    <option>OBC</option>
+    <option>SC</option>
+    <option>ST</option>
+</select>
+
+<select>
+    <option>Course</option>
+    <option>CSE</option>
+    <option>ECE</option>
+    <option>ME</option>
+    <option>Civil</option>
+</select>
+
+<input type="file">
+
+<div class="btns">
+    <button class="submit" type="submit">Submit</button>
+    <button class="reset" type="reset">Reset</button>
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<div class="footer">
+    📍 Polytechnic College Bhagalpur | 📞 +91 98657868799 | ✉ gpbgp@college.com
+</div>
+
+</body>
+</html>
